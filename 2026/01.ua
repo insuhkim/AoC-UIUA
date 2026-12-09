@@ -1,10 +1,9 @@
 ~ "git: github.com/amatgil/steal-gift" ~ AoCGet
 
-Input ← AoCGet 2026 1
-Parse ← ⊜⋕⊸≠@\n
+Input ← ⊜⋕⊸≠@\n AoCGet 2026 1
 
 Part₁ ← /×↙₃⊏⍖⊕⊃⧻⊢⊸⊛
 Part₂ ← /×↙₃⊏⍏⊕⊃⧻⊢⊸⊛
 
-Part₁ Parse Input
-Part₂ Parse Input
+Part₁ Input
+Part₂ Input
