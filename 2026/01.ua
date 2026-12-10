@@ -2,8 +2,8 @@
 
 Input ← ⊜⋕⊸≠@\n AoCGet 2026 1
 
-Part₁ ← /×↙₃⊏⍖⊕⊃⧻⊢⊸⊛
-Part₂ ← /×↙₃⊏⍏⊕⊃⧻⊢⊸⊛
+Part₁ ← /×↙₃⊏⍖°▽⍆
+Part₂ ← /×↙₃⊏⍏°▽⍆
 
 ⊃Part₁Part₂ Input
 
