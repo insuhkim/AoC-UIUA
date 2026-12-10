@@ -1,3 +1,9 @@
-## advent of code solutions in UIUA
+# Advent of Code Solutions in Uiua
 
-used [steal-gift](https://github.com/amatgil/steal-gift)
+Run a solution with:
+
+```bash
+uiua run 2026/01.ua
+```
+
+Solutions use the [steal-gift](https://github.com/amatgil/steal-gift) module.
