@@ -1,14 +1,15 @@
 ~ "git: github.com/amatgil/steal-gift" ~ AoCGet
 
-Input ← ⊜⋕⊸≠@\n AoCGet 2026 1
+Input ← AoCGet 2026 1
 
-Part₁ ← /×↙₃⊏⍖°▽⍆
-Part₂ ← /×↙₃⊏⍏°▽⍆
+Parse ← ⊜⋕⊸≠@\n
+Part₁ ← /×↙₃⊏⍖°▽⍆ Parse
+Part₂ ← /×↙₃⊏⍏°▽⍆ Parse
 
 ⊃Part₁Part₂ Input
 
 ┌─╴test
-  T ← 57_57_55_57_76_78_57_45_43_78_43_76_43_78_57_45_57_76_43_43_76
+  T ← "57\n57\n55\n57\n76\n78\n57\n45\n43\n78\n43\n76\n43\n78\n57\n45\n57\n76\n43\n43\n76"
   ⍤⤙≍186276 Part₁ T
   ⍤⤙≍193050 Part₂ T
 └─╴

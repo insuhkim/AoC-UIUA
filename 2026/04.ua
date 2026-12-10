@@ -1,36 +1,35 @@
 ~ "git: github.com/amatgil/steal-gift" ~ AoCGet
 
 Input ← AoCGet 2026 4
+
 Parse ← ⊜□⊸≠@\n
+Part₁ ← /+≡◇(⊙◌ ⍢+₁(=₀/↧≡(≤₁⧻▽⊸≠@?◴) ⍉⬚@?↯⊂∞) 1) Parse
+Part₂ ← Part₁ /$"__" Parse
 
-Part₁ ← /+≡◇(
-  ⊙◌ ⍢+₁(=₀/↧≡(≤₁⧻▽⊸≠@?◴) ⍉⬚@?↯⊂∞) 1
-)
-
-Part₂ ← Part₁ □/$"__"
-
-⊃Part₁Part₂ Parse Input
+┌─╴answer
+  ⊃Part₁Part₂ Input
+└─╴
 
 ┌─╴test
-  ⍤⤙≍ 16 Part₁ Parse $ rgbrgbrgbr
-                     $ ?rv
-                     $ o??v???y
-                     $ ??bg?v??
-                     $ ??b?????
-                     $ ???
+  ⍤⤙≍ 16 Part₁ $ rgbrgbrgbr
+               $ ?rv
+               $ o??v???y
+               $ ??bg?v??
+               $ ??b?????
+               $ ???
 
-  ⍤⤙≍ 16 Part₂ Parse $ rro??
-                     $ ?g
-                     $ ?g???
-                     $ ??r?????
-                     $ ??g?
-                     $ ??
-                     $ yy?v?o
-                     $ ???v
-                     $ b?g??
-                     $ ?y??v?or
-                     $ ????r?o
-                     $ ??
-                     $ ?????
-                     $ ?r??v?r
+  ⍤⤙≍ 16 Part₂ $ rro??
+               $ ?g
+               $ ?g???
+               $ ??r?????
+               $ ??g?
+               $ ??
+               $ yy?v?o
+               $ ???v
+               $ b?g??
+               $ ?y??v?or
+               $ ????r?o
+               $ ??
+               $ ?????
+               $ ?r??v?r
 └─╴
