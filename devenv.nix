@@ -1,5 +1,5 @@
 { pkgs, lib, config, inputs, ... }:
 
 {
-  packages = [ pkgs.uiua ];
+  packages = with pkgs; [ uiua uiua386 ];
 }
