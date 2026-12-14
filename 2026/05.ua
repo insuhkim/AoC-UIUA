@@ -4,7 +4,7 @@ Input ← AoCGet 2026 5
 
 Parse ← ≡⍚°$"[_]"⊜□⊸≠@ 
 
-# Next ? Btn Num
+# Num′ ? Btn Num
 W ← ⍣(
   ×⋕ °$"*_"
 | ⌊÷⋕ °$"/_"
@@ -19,11 +19,15 @@ Part₁ ← (
   /+◴/◇⊂≡⌟(□◴≡∧◇W⊙0⧅⋅⋅1)
 )
 
-# Next ? Btn Num
+# Num′ ? Btn Num
 W′ ← ⨬∘⋅∘ >₄⧻⊸°⋕⊸W
 Part₂ ← (
-  0 ¤0 Parse
-  /+◌ ⍢(⊃⧻(⍆◴♭⊞(˜W′⊙°□))◌|>⊙⧻)
+  ¤0 [] Parse
+  ⍢(⊃(◴♭⊞(˜W′⊙°□)⊙⋅∘)⋅∘
+    ⊃(▽¬⤚˜∊)(◴⊂)
+  | ≠₀⧻
+  ) # ToVisit′ Visited′ ? ToVisit Visited Buttons
+  /+◌
 )
 
 ⊃Part₁Part₂ Input
