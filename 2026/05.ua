@@ -19,7 +19,12 @@ Part₁ ← (
   /+◴/◇⊂≡⌟(□◴≡∧◇W⊙0⧅⋅⋅1)
 )
 
-Part₂ ← ◌ # not implemented yet
+# Next ? Btn Num
+W′ ← ⨬∘⋅∘ >₄⧻⊸°⋕⊸W
+Part₂ ← (
+  0 ¤0 Parse
+  /+◌ ⍢(⊃⧻(⍆◴♭⊞(˜W′⊙°□))◌|>⊙⧻)
+)
 
 ⊃Part₁Part₂ Input
 
