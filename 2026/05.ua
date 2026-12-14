@@ -3,7 +3,7 @@
   Day  ← 5
 └─╴
 
-┌─╴Solution
+┌─╴Solution ~ Part₁ Part₂
   Parse ↚ ≡⍚°$"[_]"⊜□⊸≠@ 
 
   # Num′ ? Btn Num
@@ -36,16 +36,13 @@
 
 ┌─╴test
   T ← "[9] [*9] [/2] [1->9] [oct] [bksp]"
-  Solution!(
-    ⍤⤙≍ 4268 Part₁ T
-    ⍤⤙≍ 35332647 Part₂ T
-  )
+  ⍤⤙≍4268 Part₁ T
+  ⍤⤙≍35332647 Part₂ T
 └─╴
 
 ┌─╴Answer
   ~ "git: github.com/amatgil/steal-gift" ~ AoCGet
   Input ← AoCGet Date!(Year Day)
 
-  Solution!(⊃Part₂ Part₁) Input
-  ⊓$Part₂ $Part₁
+  ⊓$Part₂$Part₁ ⊃Part₂Part₁ Input
 └─╴
